@@ -1289,7 +1289,7 @@ packages:
     resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
 
   fleet-config@https://codeload.github.com/borntojesus/fleet-config/tar.gz/f41c5a73621949f42e1913e7479d259e8aa5e6de:
-    resolution: {gitHosted: true, integrity: sha512-2ttXnO5E+ir9GFXgRR8S2MsItsZ5gdaedboVxfVwTg4OkL3RA1gMaQgGNLmvAiN8Tk76Shr2/ipA9v4Lr/a0ZQ==, tarball: https://codeload.github.com/borntojesus/fleet-config/tar.gz/f41c5a73621949f42e1913e7479d259e8aa5e6de}
+    resolution: {gitHosted: true, integrity: sha512-YgmpHn1BeGGaWXj0G8VTDYTQfhYFsqNjbjldcpWHGIaRsXrmP4hpjl+1sez2/anBOytI68DsDS+bktSeaXRlNA==, tarball: https://codeload.github.com/borntojesus/fleet-config/tar.gz/f41c5a73621949f42e1913e7479d259e8aa5e6de}
     version: 1.0.0
     peerDependencies:
       eslint: '>=9'
