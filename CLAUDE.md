@@ -3,6 +3,9 @@
 Shared packages for the Alpina internal fleet. pnpm workspace, Node 22,
 TypeScript strict ESM, `packages/*`. Consumed as pinned git deps.
 
+- **Stack:** TypeScript, pnpm
+- **Status:** active — last commit 2026-11-23
+
 Read [README.md](README.md) for what each package holds and how a consumer
 installs it. This file is the rules.
 
