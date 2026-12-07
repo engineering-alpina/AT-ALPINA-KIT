@@ -6,6 +6,7 @@ TypeScript strict ESM, `packages/*`. Consumed as pinned git deps.
 - **Stack:** TypeScript, pnpm
 - **Status:** active — last commit 2026-12-02; latest tag v0.4.4, HEAD one docs commit past it
 - **Deploy:** see DEPLOY.md
+- **Canonical:** this repo is canonical = AT-ALPINA-KIT (consumed by AT-ALPINA-HUB at v0.4.3). The old local copy `alpina-kit` was moved to `alpina/ARCHIVE/` on 2026-12-07 (GitHub repo untouched).
 
 Read [README.md](README.md) for what each package holds and how a consumer
 installs it. This file is the rules.
